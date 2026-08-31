@@ -60,5 +60,4 @@ r2=r2_score(y_test,y_pred)
 print("R2:",r2)
 print("MAE:",mae)
 print("RMSE:",rmse)
-x=np.mean(np.abs((y_test-y_pred)/y_test)*100)
-print(x)
+
